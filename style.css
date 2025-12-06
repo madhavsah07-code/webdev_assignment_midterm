@@ -1,0 +1,199 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+
+:root{
+  --bg: #0f1720;
+  --panel: #1f2937;
+  --muted: #94a3b8;
+  --accent: #ff7b59;
+  --accent-2: #ff936e;
+  --card: rgba(255,255,255,0.03);
+  --glass: rgba(255,255,255,0.03);
+  --radius: 10px;
+  --max-width: 1100px;
+  --gap: 16px;
+  --text: #e6eef6;
+}
+body{
+  font-family: "Segoe UI", Roboto, Inter, system-ui, -apple-system, Arial;
+  background: linear-gradient(180deg, #071021 0%, var(--bg) 100%);
+  color: var(--text);
+  line-height: 1.4;
+  padding: 20px;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 14px 20px;
+  max-width: var(--max-width);
+  margin: 0 auto 22px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 8px 22px rgba(2,6,23,0.6);
+}
+
+.navbar{
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.3px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+/* .btn is your ul; style list horizontally */
+.btn{
+  display:flex;
+  gap: 20px;
+  list-style: none;
+  align-items:center;
+}
+.btn li a{
+  color: var(--text);
+  text-decoration:none;
+  padding:8px 10px;
+  border-radius:8px;
+  font-weight:600;
+  transition: all .14s ease;
+  color: var(--muted);
+}
+.btn li a:hover{
+  color: white;
+  background: var(--glass);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(2,6,23,0.6);
+}
+h1{
+  text-align: center;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  color: var(--accent-2);
+  font-size: 1.6rem;
+  letter-spacing: 0.2px;
+}
+.input-area{
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  padding: 18px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.02);
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+}
+#quoteInput{
+  flex: 1 1 auto;
+  padding: 12px 14px;
+  font-size: 1rem;
+  color: var(--text);
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 10px;
+  outline: none;
+  transition: box-shadow .14s ease, transform .12s ease;
+}
+#quoteInput:focus{
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6), 0 0 0 6px rgba(255,123,89,0.06);
+  transform: translateY(-2px);
+  border-color: rgba(255,123,89,0.3);
+}
+#addBtn{
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 700;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color: #111;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(255,123,89,0.12);
+  transition: transform .12s ease, filter .12s ease;
+}
+#addBtn:hover{ filter: brightness(1.03); transform: translateY(-2px); }
+#addBtn:active{ transform: translateY(1px); }
+section.quotes-list{
+  width: 100%;
+  margin-top: 18px;
+  padding: 16px;
+  background: transparent;
+}
+section.quotes-list h2{
+  color: #e9eef6;
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+#quotesUl{
+  list-style: none;
+  display:flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+
+
+#quotesUl > li{
+  display:flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.03);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+#quotesUl > li:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(2,6,23,0.6);
+}
+
+#quotesUl > li .quote-text,
+#quotesUl > li p{
+  flex: 1 1 auto;
+  color: #e6eef6;
+  font-weight: 500;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+
+#quotesUl > li .actions{
+  display:flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+  min-width: 110px;
+} */
+.btn-delete{
+  background: transparent;
+  color: #ffb4ab;
+  border: 1px solid rgba(255,180,171,0.12);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-delete:hover{
+  background: rgba(255,80,70,0.06);
+  color: #ff6b57;
+}
+
+#emptyMsg{
+  margin-top: 10px;
+  color: var(--muted);
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.01);
+}
+
+
